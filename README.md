@@ -85,6 +85,10 @@
 
 Below are some of my most notable projects—built using Django, Java, PHP, and machine learning. Click any project to view the source, demo, and readme.
 
+- [Capstone Nexus](https://github.com/Sh-aran13/capstone-nexus)  
+  Tech: PHP 8.2 • PostgreSQL 15 • Server-Side Rendering • Vanilla CSS3/ES6+ • Chart.js 4.4  
+  Short: University project supervision and evaluation platform for team management, faculty mentoring, milestone tracking, document versioning, and academic progress analytics.
+
 - [Library Management System (Django)](https://github.com/Sh-aran13/Library-Management-System-using-Django)  
   Tech: Python • Django • SQLite/Postgres • HTML/CSS  
   Short: A full-featured library management web app with book, member, and issue/return management flows. Good for learning CRUD, authentication, and admin workflows.
